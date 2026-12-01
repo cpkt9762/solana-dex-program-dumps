@@ -1358,6 +1358,14 @@
       "reference": "https://defillama.com/protocol/bisonfi",
       "versions": [
         {
+          "last_deployed_slot": 475918558,
+          "sha256": "71b0ff93d8bef2e0c9fb200b3ed35645432266fa40ed5063a24fbac428882e25",
+          "size": 233288,
+          "collected_at": "2026-12-01T02:33:30Z",
+          "release_tag": "snapshot-2026-12-01",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/bisonfi-475918558.so"
+        },
+        {
           "last_deployed_slot": 473502688,
           "sha256": "a6dc13be0f93d291eac98b23ec711e266b4919c6da052cc86cabc3fefa20aac5",
           "size": 232464,
@@ -1552,6 +1560,14 @@
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
         {
+          "last_deployed_slot": 475746634,
+          "sha256": "113a66063ef0c0cf3bf76de79da1ca12c127675e368873d4cecae1f0ee3e711d",
+          "size": 315784,
+          "collected_at": "2026-12-01T02:33:40Z",
+          "release_tag": "snapshot-2026-12-01",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/obsidian-475746634.so"
+        },
+        {
           "last_deployed_slot": 470013056,
           "sha256": "d57635bc0efcd8efd40f888f772e98dfcf86ea92663fd571d55c0566eb5f0141",
           "size": 307864,
@@ -1738,6 +1754,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 475802870,
+          "sha256": "16172e5d56e1c167ee305bbda618690ba7c35792590d2634de6b35e57d9386ab",
+          "size": 2154136,
+          "collected_at": "2026-12-01T02:33:47Z",
+          "release_tag": "snapshot-2026-12-01",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/jupiter-v6-475802870.so"
+        },
+        {
           "last_deployed_slot": 470226883,
           "sha256": "bcd369e5dd7502294a98d71110fa12e4aa06659ff860ae7a0a56c4d2bd795f09",
           "size": 2118824,
@@ -1907,6 +1931,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 475878048,
+          "sha256": "e194b4d9094e3fdcde721ad67353c93cd340a6c232fa34379d38362063bb1089",
+          "size": 3221992,
+          "collected_at": "2026-12-01T02:33:54Z",
+          "release_tag": "snapshot-2026-12-01",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/dflow-aggregator-v4-475878048.so"
+        },
         {
           "last_deployed_slot": 471904949,
           "sha256": "641df1d3291ac1340b0967abedf82664c19a520d64c26e305bfa14421667bc27",

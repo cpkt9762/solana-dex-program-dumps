@@ -3,14 +3,14 @@
   "program_id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "4Ec7ZxZS6Sbdg5UGSLHbAnM7GQHp2eFd4KYWRexAipQT",
-  "sha256": "bcd369e5dd7502294a98d71110fa12e4aa06659ff860ae7a0a56c4d2bd795f09",
-  "size": 2118824,
-  "onchain_sha256": "2565072a9fd6a4cee2e824136cb43d0a7dc23504045048cecd93c72e5f6dc573",
+  "sha256": "16172e5d56e1c167ee305bbda618690ba7c35792590d2634de6b35e57d9386ab",
+  "size": 2154136,
+  "onchain_sha256": "8dc677fecd01ec65c5e4c85c42851a92e262dd83eab9df4705a93411a46310e9",
   "onchain_size": 2892224,
-  "last_deployed_slot": 470226883,
+  "last_deployed_slot": 475802870,
   "upgrade_authority": "CvQZZ23qYDWF2RUpxYJ8y9K4skmuvYEEjH7fK58jtipQ",
-  "collected_at": "2026-11-16T22:20:19Z",
-  "previous_slot": 468023491,
-  "release_tag": "snapshot-2026-11-16",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-16/jupiter-v6-470226883.so"
+  "collected_at": "2026-12-01T02:33:47Z",
+  "previous_slot": 470226883,
+  "release_tag": "snapshot-2026-12-01",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/jupiter-v6-475802870.so"
 }

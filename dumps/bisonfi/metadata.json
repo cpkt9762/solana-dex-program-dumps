@@ -3,14 +3,14 @@
   "program_id": "BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCSUypi",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "42snJ7ip4zKKsip3EtaMoBo8wzoRsQJSzgUSFXAVJFfG",
-  "sha256": "a6dc13be0f93d291eac98b23ec711e266b4919c6da052cc86cabc3fefa20aac5",
-  "size": 232464,
-  "onchain_sha256": "606616768cfe38db09a612e5921842f85e56bdd159d1cd06c912147ae01808a8",
+  "sha256": "71b0ff93d8bef2e0c9fb200b3ed35645432266fa40ed5063a24fbac428882e25",
+  "size": 233288,
+  "onchain_sha256": "802970181465eb613f4dd3247754906333e9f566e8f235d272b715f01183cbc6",
   "onchain_size": 252552,
-  "last_deployed_slot": 473502688,
+  "last_deployed_slot": 475918558,
   "upgrade_authority": "6dDjBZdpafRKe7WuVHYTF1HphW1BWiKqioMD5eBGYipS",
-  "collected_at": "2026-11-24T22:36:20Z",
-  "previous_slot": 470982720,
-  "release_tag": "snapshot-2026-11-24",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-24/bisonfi-473502688.so"
+  "collected_at": "2026-12-01T02:33:30Z",
+  "previous_slot": 473502688,
+  "release_tag": "snapshot-2026-12-01",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-01/bisonfi-475918558.so"
 }
