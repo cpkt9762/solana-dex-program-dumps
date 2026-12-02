@@ -1358,6 +1358,14 @@
       "reference": "https://defillama.com/protocol/bisonfi",
       "versions": [
         {
+          "last_deployed_slot": 476325240,
+          "sha256": "f209806d46d18f6f7bdc29cf71b64512a4fa19f23a631a08b510484aebbdd475",
+          "size": 233608,
+          "collected_at": "2026-12-02T03:04:08Z",
+          "release_tag": "snapshot-2026-12-02",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-02/bisonfi-476325240.so"
+        },
+        {
           "last_deployed_slot": 475918558,
           "sha256": "71b0ff93d8bef2e0c9fb200b3ed35645432266fa40ed5063a24fbac428882e25",
           "size": 233288,
@@ -1932,6 +1940,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 476282251,
+          "sha256": "f1b22ac694b7e489ed2e58b55696f170e320b3f5d9ca5e44386e99d4b612287c",
+          "size": 3095936,
+          "collected_at": "2026-12-02T03:04:44Z",
+          "release_tag": "snapshot-2026-12-02",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-02/dflow-aggregator-v4-476282251.so"
+        },
+        {
           "last_deployed_slot": 475878048,
           "sha256": "e194b4d9094e3fdcde721ad67353c93cd340a6c232fa34379d38362063bb1089",
           "size": 3221992,
@@ -2146,6 +2162,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 476408411,
+          "sha256": "1ab90aa3d2c0c728cca86e523a89b5bc5f5ca1be7492b9f43f47546f958a9c02",
+          "size": 2360704,
+          "collected_at": "2026-12-02T03:04:55Z",
+          "release_tag": "snapshot-2026-12-02",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-02/bitget-dex-aggregator-476408411.so"
+        },
         {
           "last_deployed_slot": 467642695,
           "sha256": "d5b3dfaf179f7c445dfaf52230334708766467929740a9a69498e69831f0ffb3",
