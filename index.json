@@ -1498,6 +1498,14 @@
       "reference": "https://defillama.com/protocol/quantumamm",
       "versions": [
         {
+          "last_deployed_slot": 476593172,
+          "sha256": "0bcf339543b75e7a55332a65a0cdea59cf3eac8694305da6d76b9d0aae26a7c7",
+          "size": 150736,
+          "collected_at": "2026-12-03T07:49:02Z",
+          "release_tag": "snapshot-2026-12-03",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-03/quantum-476593172.so"
+        },
+        {
           "last_deployed_slot": 464985056,
           "sha256": "594ddd559a0f05d72e5e0746671aa1846e414c3f4f5f0185687fbbc156bb1e73",
           "size": 150528,
@@ -2047,6 +2055,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 476687621,
+          "sha256": "72b12b4ea186fcf320ff650bcaef01bbf6ad91f81e2b1eb50444ace8bb40d67f",
+          "size": 3493592,
+          "collected_at": "2026-12-03T07:49:18Z",
+          "release_tag": "snapshot-2026-12-03",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-03/titan-476687621.so"
+        },
+        {
           "last_deployed_slot": 473476267,
           "sha256": "68fc765cdf4005c560db3ba9db453061fd381b43c3049991423c50b80ddeee43",
           "size": 3324616,
@@ -2232,6 +2248,14 @@
       "website": "https://liquidmesh.io/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 476860353,
+          "sha256": "770625cb3a7f9c7e59f0e185c717f90953ae49b7eee05fe496111d3fcabf5bfa",
+          "size": 1160848,
+          "collected_at": "2026-12-03T07:49:25Z",
+          "release_tag": "snapshot-2026-12-03",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-03/liquidmesh-router-476860353.so"
+        },
         {
           "last_deployed_slot": 470517967,
           "sha256": "32c95cb1c72c96486c14dd4790ca75e0fbe6ac8567f9b685d3784fec69740f86",

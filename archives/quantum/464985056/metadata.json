@@ -1,0 +1,16 @@
+{
+  "name": "quantum",
+  "program_id": "QuaNtZsgYRe5Z9Bk4LZ4cTD9tbkVoyCNf1R2BN9bBDv",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "7mcuRHpxz7umw9qi11ZybbiDtQu9AjWMb563Yrnam6BW",
+  "sha256": "594ddd559a0f05d72e5e0746671aa1846e414c3f4f5f0185687fbbc156bb1e73",
+  "size": 150528,
+  "onchain_sha256": "decc0790c9a755f3624fc5a0b4187da5345c88d047a238421e1b91ef2fa05ed7",
+  "onchain_size": 164992,
+  "last_deployed_slot": 464985056,
+  "upgrade_authority": "qtSTQb8FwK27pGSJMUXE3vqAN8doEVWAbvSxUPQhCCg",
+  "collected_at": "2026-11-03T22:36:03Z",
+  "previous_slot": 462400514,
+  "release_tag": "snapshot-2026-11-03",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-03/quantum-464985056.so"
+}
