@@ -825,6 +825,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 477032123,
+          "sha256": "2247b4724f76cdc0ea53d5e0cd642e4b3932474324cd5673e9a0e57b71c8265b",
+          "size": 303696,
+          "collected_at": "2026-12-04T08:02:35Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/stepn-477032123.so"
+        },
+        {
           "last_deployed_slot": 348857285,
           "sha256": "f764057f44629d4080e54538263ec8a9df965f09a2cab33a3300bf905eaaf490",
           "size": 194544,
@@ -1315,6 +1323,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 476965067,
+          "sha256": "7d4ce9da46cc979658cf0a96981e6ecd7c36560d00dceeeb9c5b54404afa9f9c",
+          "size": 393536,
+          "collected_at": "2026-12-04T08:02:56Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/zerofi-476965067.so"
+        },
+        {
           "last_deployed_slot": 470784727,
           "sha256": "4bb0e7919413b8a0103d2a2ae5e8814ac3115bd3e7910ecfe3e6302cbb8bd7da",
           "size": 388608,
@@ -1575,6 +1591,14 @@
       "website": null,
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
+        {
+          "last_deployed_slot": 477216810,
+          "sha256": "d05168da137e6f158ccd983437536fe1298be64b09c30be042ce874120e70190",
+          "size": 247392,
+          "collected_at": "2026-12-04T08:03:03Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/obsidian-477216810.so"
+        },
         {
           "last_deployed_slot": 475746634,
           "sha256": "113a66063ef0c0cf3bf76de79da1ca12c127675e368873d4cecae1f0ee3e711d",
@@ -1840,6 +1864,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 477231442,
+          "sha256": "69dc054e1253de514920506abff9d52faa92c8275086932ad2e2b5b15f5c708a",
+          "size": 1248,
+          "collected_at": "2026-12-04T08:03:11Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/jupiter-v5-1-477231442.so"
+        },
+        {
           "last_deployed_slot": 196779364,
           "sha256": "24058b03c71c42948d33b67a4d80a18ebea076af2ec1c81daa528cd28e179ae7",
           "size": 1213760,
@@ -1878,6 +1910,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 477230284,
+          "sha256": "69dc054e1253de514920506abff9d52faa92c8275086932ad2e2b5b15f5c708a",
+          "size": 1248,
+          "collected_at": "2026-12-04T08:03:15Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/jupiter-v3-477230284.so"
+        },
+        {
           "last_deployed_slot": 137541378,
           "sha256": "8e1d0712e7e021fe86be048647c5650909f7b01b31d6ef3b63db9d32d682f20e",
           "size": 1330096,
@@ -1896,6 +1936,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 476897493,
+          "sha256": "a3c0c3cf872d2440016d729b66e9cd8c07c64a74a211bc1c41bd538c59761dca",
+          "size": 3296136,
+          "collected_at": "2026-12-04T08:03:18Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/okx-dex-router-v3-476897493.so"
+        },
         {
           "last_deployed_slot": 473200129,
           "sha256": "66e73140b12f6e3d505d94c5c3e9e5355afabc8feea76231a3366dda6afe041a",
@@ -2178,6 +2226,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 477273216,
+          "sha256": "98ba02e5b98e530a029ccb61f5d94103b8b53ed102d9b1279d2c8ec11b78b604",
+          "size": 2293576,
+          "collected_at": "2026-12-04T08:03:25Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/bitget-dex-aggregator-477273216.so"
+        },
         {
           "last_deployed_slot": 476408411,
           "sha256": "1ab90aa3d2c0c728cca86e523a89b5bc5f5ca1be7492b9f43f47546f958a9c02",

@@ -1,0 +1,16 @@
+{
+  "name": "bitget-dex-aggregator",
+  "program_id": "s7SunwrPG5SbViEKiViaDThPRJxkkTrNx2iRPN3exNC",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "DEcSydUJGmtg4SSpvaNfsqSikXnT2evjEwGXmoRPgj8D",
+  "sha256": "1ab90aa3d2c0c728cca86e523a89b5bc5f5ca1be7492b9f43f47546f958a9c02",
+  "size": 2360704,
+  "onchain_sha256": "09fa00e77d3b0b006efde808b1bfadc3b03a1d4b1031bd71d40dd1219cd3d390",
+  "onchain_size": 2368812,
+  "last_deployed_slot": 476408411,
+  "upgrade_authority": "22WRsfxoB9A6ctwD7735eyYxJidWsVbSvXQKcPAtaywB",
+  "collected_at": "2026-12-02T03:04:55Z",
+  "previous_slot": 467642695,
+  "release_tag": "snapshot-2026-12-02",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-02/bitget-dex-aggregator-476408411.so"
+}
