@@ -544,6 +544,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 477469970,
+          "sha256": "9278b7bc2876e3507b0e9b6aa5cde07063a2fa05da68f6de29a6eba61d684447",
+          "size": 1955896,
+          "collected_at": "2026-12-04T20:59:11Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/pump-fun-477469970.so"
+        },
+        {
           "last_deployed_slot": 474715515,
           "sha256": "0d3baab02d7549b747b3901281d0d33042dd3a0f0478ca08047a935dec8c4edc",
           "size": 1955512,
@@ -594,6 +602,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 477469907,
+          "sha256": "74db8c466746205890d3b5a2d46ef39139b1b1dcce92162d311d04fce295c2d7",
+          "size": 1274264,
+          "collected_at": "2026-12-04T20:59:15Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/pump-swap-477469907.so"
+        },
         {
           "last_deployed_slot": 471854493,
           "sha256": "1e34f8394915a9ae66d000d10bda7388fc9a6199457517f388d4915ac579670a",
@@ -1323,6 +1339,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 477490522,
+          "sha256": "cec84e1a7a000c87da90678501de3480623e66065696508e0f297e7c16982600",
+          "size": 393888,
+          "collected_at": "2026-12-04T20:59:41Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/zerofi-477490522.so"
+        },
+        {
           "last_deployed_slot": 476965067,
           "sha256": "7d4ce9da46cc979658cf0a96981e6ecd7c36560d00dceeeb9c5b54404afa9f9c",
           "size": 393536,
@@ -1373,6 +1397,14 @@
       "website": null,
       "reference": "https://defillama.com/protocol/bisonfi",
       "versions": [
+        {
+          "last_deployed_slot": 477463391,
+          "sha256": "4772fea520108f8113e8ed16a3ad05d3ca9b1566a1907305ef3ed7db5c553f71",
+          "size": 233680,
+          "collected_at": "2026-12-04T20:59:43Z",
+          "release_tag": "snapshot-2026-12-04",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/bisonfi-477463391.so"
+        },
         {
           "last_deployed_slot": 476325240,
           "sha256": "f209806d46d18f6f7bdc29cf71b64512a4fa19f23a631a08b510484aebbdd475",

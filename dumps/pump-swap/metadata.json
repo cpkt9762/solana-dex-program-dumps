@@ -3,14 +3,14 @@
   "program_id": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "6naEzKeUuFh1Jeeu51NXQgr5qkXgXtc9WKNct4xynVJc",
-  "sha256": "1e34f8394915a9ae66d000d10bda7388fc9a6199457517f388d4915ac579670a",
-  "size": 1271752,
-  "onchain_sha256": "c75b6c042e6111965915ebafaba02fd4b241ff508326f6d7c83873910bba1722",
+  "sha256": "74db8c466746205890d3b5a2d46ef39139b1b1dcce92162d311d04fce295c2d7",
+  "size": 1274264,
+  "onchain_sha256": "f805e0e4f4af4113e4b131b845de63d4c3562c0c7dc26a7d92b1717253e2f47e",
   "onchain_size": 10485715,
-  "last_deployed_slot": 471854493,
+  "last_deployed_slot": 477469907,
   "upgrade_authority": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
-  "collected_at": "2026-11-20T20:31:23Z",
-  "previous_slot": 469811067,
-  "release_tag": "snapshot-2026-11-20",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-20/pump-swap-471854493.so"
+  "collected_at": "2026-12-04T20:59:15Z",
+  "previous_slot": 471854493,
+  "release_tag": "snapshot-2026-12-04",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/pump-swap-477469907.so"
 }

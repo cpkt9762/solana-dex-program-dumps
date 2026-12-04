@@ -1,0 +1,16 @@
+{
+  "name": "pump-fun",
+  "program_id": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "B5MvUwXdiW1NMM6QFFD3ssPKBujD4zMohncbM73Z2BQu",
+  "sha256": "0d3baab02d7549b747b3901281d0d33042dd3a0f0478ca08047a935dec8c4edc",
+  "size": 1955512,
+  "onchain_sha256": "4df2b92842f6b6c0ed8e44c0834615e088c0cf362994c8b58dfdd1ce68ad266f",
+  "onchain_size": 10485715,
+  "last_deployed_slot": 474715515,
+  "upgrade_authority": "7gZufwwAo17y5kg8FMyJy2phgpvv9RSdzWtdXiWHjFr8",
+  "collected_at": "2026-11-28T08:02:19Z",
+  "previous_slot": 471854454,
+  "release_tag": "snapshot-2026-11-28",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-28/pump-fun-474715515.so"
+}

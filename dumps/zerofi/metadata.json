@@ -3,14 +3,14 @@
   "program_id": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "6PFxy3S1LF9juamK4y6bcf3AEdJ47CF9zQV3DbdtMgBm",
-  "sha256": "7d4ce9da46cc979658cf0a96981e6ecd7c36560d00dceeeb9c5b54404afa9f9c",
-  "size": 393536,
-  "onchain_sha256": "7b1e8ed6d15d9bc101b2db015ae26fecaa69eba76c8e11cf7647c7ee6c05f5b0",
+  "sha256": "cec84e1a7a000c87da90678501de3480623e66065696508e0f297e7c16982600",
+  "size": 393888,
+  "onchain_sha256": "fe27028dc9ecb7be2701b52e930cd5f62c95d9e4cce21af81bf890f4994961ea",
   "onchain_size": 425440,
-  "last_deployed_slot": 476965067,
+  "last_deployed_slot": 477490522,
   "upgrade_authority": "UPgd1zNpfgYRRcudZyubhKPrrYKL7vKRmw25SR6qto5",
-  "collected_at": "2026-12-04T08:02:56Z",
-  "previous_slot": 470784727,
+  "collected_at": "2026-12-04T20:59:41Z",
+  "previous_slot": 476965067,
   "release_tag": "snapshot-2026-12-04",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/zerofi-476965067.so"
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/zerofi-477490522.so"
 }
