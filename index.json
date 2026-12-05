@@ -1169,6 +1169,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 477642367,
+          "sha256": "f61bd8d23a1344181a03865688bb690a09e3fee3c0526489eff4cfc839e0c3c1",
+          "size": 2520432,
+          "collected_at": "2026-12-05T08:01:07Z",
+          "release_tag": "snapshot-2026-12-05",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/jupiter-perps-477642367.so"
+        },
+        {
           "last_deployed_slot": 465131236,
           "sha256": "3f3e98031af3e52cd970b7095d9d705c35029f676e4976bca996ca403bc55bd1",
           "size": 2586336,
@@ -1338,6 +1346,14 @@
       "website": null,
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
+        {
+          "last_deployed_slot": 477522208,
+          "sha256": "9d4a6d8358a809cb3c2bae494f22fabdee792b7ea768eaf4213f7b55d9d6ddf3",
+          "size": 396744,
+          "collected_at": "2026-12-05T08:01:17Z",
+          "release_tag": "snapshot-2026-12-05",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/zerofi-477522208.so"
+        },
         {
           "last_deployed_slot": 477490522,
           "sha256": "cec84e1a7a000c87da90678501de3480623e66065696508e0f297e7c16982600",
