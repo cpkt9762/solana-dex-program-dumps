@@ -1347,6 +1347,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 477905639,
+          "sha256": "1bb594fe5269a2a3710abb4f33571e4a8e51467f770a01b34183d5188d3201df",
+          "size": 400944,
+          "collected_at": "2026-12-05T20:41:50Z",
+          "release_tag": "snapshot-2026-12-05",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/zerofi-477905639.so"
+        },
+        {
           "last_deployed_slot": 477522208,
           "sha256": "9d4a6d8358a809cb3c2bae494f22fabdee792b7ea768eaf4213f7b55d9d6ddf3",
           "size": 396744,
@@ -2150,6 +2158,14 @@
       "website": "https://titan.exchange/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 477864104,
+          "sha256": "855c3404668267bb521c73025f4df92da83f4351dd3432a803ddb0fd05b8f376",
+          "size": 3498624,
+          "collected_at": "2026-12-05T20:42:05Z",
+          "release_tag": "snapshot-2026-12-05",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/titan-477864104.so"
+        },
         {
           "last_deployed_slot": 476687621,
           "sha256": "72b12b4ea186fcf320ff650bcaef01bbf6ad91f81e2b1eb50444ace8bb40d67f",
