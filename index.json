@@ -1288,6 +1288,14 @@
       "reference": "https://defillama.com/protocol/goonfi",
       "versions": [
         {
+          "last_deployed_slot": 479040181,
+          "sha256": "d350d7fec9fea8d69e3058dea483d4fd27871fc9ef70dc5094849d5193abc077",
+          "size": 255928,
+          "collected_at": "2026-12-08T18:46:02Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/goonfi-v2-479040181.so"
+        },
+        {
           "last_deployed_slot": 474862792,
           "sha256": "6cf4384153d3ae6bc22f761486bd1db654f6381ee292815a1963d8683390b0d8",
           "size": 312048,
@@ -2083,6 +2091,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479095093,
+          "sha256": "a6cf4e7efba2bee3ff2f49d87fe05175f535074db1aa9b1965a5c2d26bf76106",
+          "size": 3093360,
+          "collected_at": "2026-12-08T18:46:20Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/dflow-aggregator-v4-479095093.so"
+        },
         {
           "last_deployed_slot": 476282251,
           "sha256": "f1b22ac694b7e489ed2e58b55696f170e320b3f5d9ca5e44386e99d4b612287c",
