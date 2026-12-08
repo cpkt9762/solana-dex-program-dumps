@@ -1,0 +1,16 @@
+{
+  "name": "obsidian",
+  "program_id": "HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "6mcBm5FaVN41Mah1owk5zARZHWW9p3GhbRms9vPGCvVC",
+  "sha256": "882dd60dfaaf7a21bbfa557695d055efd494767b5792806c64e351775f849553",
+  "size": 252128,
+  "onchain_sha256": "5fdfebf1224c102ca055c95c37976f4194424c56d28e6c71f8feb8d127a0daf2",
+  "onchain_size": 318120,
+  "last_deployed_slot": 478518268,
+  "upgrade_authority": "6iqLgPtKrpmJaXrAU8HmmcEWk9FVqsTZ2GF3eKD39xew",
+  "collected_at": "2026-12-07T08:32:41Z",
+  "previous_slot": 477216810,
+  "release_tag": "snapshot-2026-12-07",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-07/obsidian-478518268.so"
+}

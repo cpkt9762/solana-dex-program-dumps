@@ -1,0 +1,16 @@
+{
+  "name": "titan",
+  "program_id": "T1TANpTeScyeqVzzgNViGDNrkQ6qHz9KrSBS4aNXvGT",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "AJ6kePYqAgcFaYcNTYepy7y69HBHVaW3oGrVRSnSkwVC",
+  "sha256": "855c3404668267bb521c73025f4df92da83f4351dd3432a803ddb0fd05b8f376",
+  "size": 3498624,
+  "onchain_sha256": "dbb09dd195b0d2ec0d16a45833ebe650203de70aa6d807a34ec4b341c0cf9cb7",
+  "onchain_size": 3524616,
+  "last_deployed_slot": 477864104,
+  "upgrade_authority": "H92mY1R6CYDPpHjisrE3C7xqfgp7751f2R13aRoT4SbB",
+  "collected_at": "2026-12-05T20:42:05Z",
+  "previous_slot": 476687621,
+  "release_tag": "snapshot-2026-12-05",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/titan-477864104.so"
+}

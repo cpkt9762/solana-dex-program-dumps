@@ -1,0 +1,16 @@
+{
+  "name": "zerofi",
+  "program_id": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "6PFxy3S1LF9juamK4y6bcf3AEdJ47CF9zQV3DbdtMgBm",
+  "sha256": "1bb594fe5269a2a3710abb4f33571e4a8e51467f770a01b34183d5188d3201df",
+  "size": 400944,
+  "onchain_sha256": "12107d167111d67397af9f07755909cea14b201eafc985066c11a52966bad68a",
+  "onchain_size": 425440,
+  "last_deployed_slot": 477905639,
+  "upgrade_authority": "UPgd1zNpfgYRRcudZyubhKPrrYKL7vKRmw25SR6qto5",
+  "collected_at": "2026-12-05T20:41:50Z",
+  "previous_slot": 477522208,
+  "release_tag": "snapshot-2026-12-05",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-05/zerofi-477905639.so"
+}

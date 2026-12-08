@@ -75,6 +75,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 478594274,
+          "sha256": "52826c5b1a4a0a4cde83c080db37d82f02728eaa593a550a0c63f00d2abf79d9",
+          "size": 1196512,
+          "collected_at": "2026-12-08T02:17:25Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/raydium-launchlab-478594274.so"
+        },
+        {
           "last_deployed_slot": 446221802,
           "sha256": "30985f5e1f232840adc006befacd95cac2bf09f33e467c3b1cbc4a0ff4a8d00b",
           "size": 1151544,
@@ -1347,6 +1355,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 478776808,
+          "sha256": "48e2bab73283b49192d0e46565227456172b9ecf612e65685f9325bde227449d",
+          "size": 401120,
+          "collected_at": "2026-12-08T02:18:03Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/zerofi-478776808.so"
+        },
+        {
           "last_deployed_slot": 477905639,
           "sha256": "1bb594fe5269a2a3710abb4f33571e4a8e51467f770a01b34183d5188d3201df",
           "size": 400944,
@@ -1647,6 +1663,14 @@
       "website": null,
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
+        {
+          "last_deployed_slot": 478619597,
+          "sha256": "88ea39751a4c4360feb99ee20e5d86584457cbf1fc4f856a760a69b64607a9b5",
+          "size": 261568,
+          "collected_at": "2026-12-08T02:18:08Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/obsidian-478619597.so"
+        },
         {
           "last_deployed_slot": 478518268,
           "sha256": "882dd60dfaaf7a21bbfa557695d055efd494767b5792806c64e351775f849553",
@@ -2166,6 +2190,14 @@
       "website": "https://titan.exchange/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 478727753,
+          "sha256": "f1825855bd4044389fe3ec0e5e6d8924ae5cc4ae01f0e4d99830f900ce6dffdc",
+          "size": 3505656,
+          "collected_at": "2026-12-08T02:18:18Z",
+          "release_tag": "snapshot-2026-12-08",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/titan-478727753.so"
+        },
         {
           "last_deployed_slot": 477864104,
           "sha256": "855c3404668267bb521c73025f4df92da83f4351dd3432a803ddb0fd05b8f376",
