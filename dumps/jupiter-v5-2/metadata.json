@@ -3,14 +3,14 @@
   "program_id": "JUP5cHjnnCx2DppVsufsLrXs8EBZeEZzGtEK9Gdz6ow",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "8ucawBv9DM8bDugt5q6XRro9uSfjZspewjgdc3Hk2BaH",
-  "sha256": "050bac8d1596ccf9c48e9e55ffa8ae8ac7aa4479f67b3352913a7eca5ada9e77",
-  "size": 1330056,
-  "onchain_sha256": "3e73b8e69501204ff311fe28e408450ad77874f3243c8ad7897ecd88ff599084",
+  "sha256": "52a4b3da8dd7e9948cd572726a15495d2197df7f31139d99f4790386a5a3c5f1",
+  "size": 608,
+  "onchain_sha256": "4b5ad75025469804c2acaf02a123377c325383aabbbbdb42adb03cfe4c318b9e",
   "onchain_size": 2488992,
-  "last_deployed_slot": 206399479,
-  "upgrade_authority": "9hdBK7FUzv4NjZbtYfm39F5utJyFsmCwbF9Mow5Pr1sN",
-  "collected_at": "2026-10-26T08:11:20Z",
-  "previous_slot": null,
-  "release_tag": "snapshot-2026-10-26",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-10-26/jupiter-v5-2-206399479.so"
+  "last_deployed_slot": 479186003,
+  "upgrade_authority": "ALsj81N5kadbAR7dhjmXAaV9hXfMHNQiSsSWShmXeeK1",
+  "collected_at": "2026-12-09T11:41:26Z",
+  "previous_slot": 206399479,
+  "release_tag": "snapshot-2026-12-09",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-09/jupiter-v5-2-479186003.so"
 }

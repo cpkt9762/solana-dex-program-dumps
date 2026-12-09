@@ -1941,6 +1941,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 479186003,
+          "sha256": "52a4b3da8dd7e9948cd572726a15495d2197df7f31139d99f4790386a5a3c5f1",
+          "size": 608,
+          "collected_at": "2026-12-09T11:41:26Z",
+          "release_tag": "snapshot-2026-12-09",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-09/jupiter-v5-2-479186003.so"
+        },
+        {
           "last_deployed_slot": 206399479,
           "sha256": "050bac8d1596ccf9c48e9e55ffa8ae8ac7aa4479f67b3352913a7eca5ada9e77",
           "size": 1330056,
@@ -1959,6 +1967,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479186291,
+          "sha256": "52a4b3da8dd7e9948cd572726a15495d2197df7f31139d99f4790386a5a3c5f1",
+          "size": 608,
+          "collected_at": "2026-12-09T11:41:31Z",
+          "release_tag": "snapshot-2026-12-09",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-09/jupiter-v5-1-479186291.so"
+        },
         {
           "last_deployed_slot": 477231442,
           "sha256": "69dc054e1253de514920506abff9d52faa92c8275086932ad2e2b5b15f5c708a",
@@ -1987,6 +2003,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 479185718,
+          "sha256": "52a4b3da8dd7e9948cd572726a15495d2197df7f31139d99f4790386a5a3c5f1",
+          "size": 608,
+          "collected_at": "2026-12-09T11:41:33Z",
+          "release_tag": "snapshot-2026-12-09",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-09/jupiter-v4-479185718.so"
+        },
+        {
           "last_deployed_slot": 199472471,
           "sha256": "9fd795e112897976487aa291e00f55010124b4846b474740b07a3a1be1725445",
           "size": 1220744,
@@ -2005,6 +2029,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479186592,
+          "sha256": "52a4b3da8dd7e9948cd572726a15495d2197df7f31139d99f4790386a5a3c5f1",
+          "size": 608,
+          "collected_at": "2026-12-09T11:41:35Z",
+          "release_tag": "snapshot-2026-12-09",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-09/jupiter-v3-479186592.so"
+        },
         {
           "last_deployed_slot": 477230284,
           "sha256": "69dc054e1253de514920506abff9d52faa92c8275086932ad2e2b5b15f5c708a",

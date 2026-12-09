@@ -1,0 +1,16 @@
+{
+  "name": "jupiter-v3",
+  "program_id": "JUP3c2Uh3WA4Ng34tw6kPd2G4C5BB21Xo36Je1s32Ph",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "9VsuiyU1ZgYL53YFYq1KSiQnGgBJkyTujTNUXwnKcc6d",
+  "sha256": "69dc054e1253de514920506abff9d52faa92c8275086932ad2e2b5b15f5c708a",
+  "size": 1248,
+  "onchain_sha256": "03ad5a072eeab15ac7d7fb56e8531b96d44d9b145b7160a42750bee847cd1f31",
+  "onchain_size": 1706816,
+  "last_deployed_slot": 477230284,
+  "upgrade_authority": "ALsj81N5kadbAR7dhjmXAaV9hXfMHNQiSsSWShmXeeK1",
+  "collected_at": "2026-12-04T08:03:15Z",
+  "previous_slot": 137541378,
+  "release_tag": "snapshot-2026-12-04",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-04/jupiter-v3-477230284.so"
+}
