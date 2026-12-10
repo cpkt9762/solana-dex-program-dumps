@@ -3,14 +3,14 @@
   "program_id": "goonuddtQRrWqqn5nFyczVKaie28f3kDkHWkHtURSLE",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "124gUYwjVnJQ4sJsFug9gHPzPLEtwCbAQC5LkbaDgx9s",
-  "sha256": "d350d7fec9fea8d69e3058dea483d4fd27871fc9ef70dc5094849d5193abc077",
-  "size": 255928,
-  "onchain_sha256": "509957f54f9c163d541d068fb4db038b4522f37a040f4b1280b3978d1a204f76",
+  "sha256": "626a8ea90f6b5d2f0f417a16f4b43f2f6a032de676c520fba4c414c1023d72a8",
+  "size": 259200,
+  "onchain_sha256": "1d81635bfbcf26efd0c21eef867292321dcb4405e6d0b0ed30c6b0325e9d1039",
   "onchain_size": 327624,
-  "last_deployed_slot": 479040181,
+  "last_deployed_slot": 479652230,
   "upgrade_authority": "BBvfpKqYovhzEjS4Ch1xZXFdxkaoUiXsujR9kgN1t8iR",
-  "collected_at": "2026-12-08T18:46:02Z",
-  "previous_slot": 474862792,
-  "release_tag": "snapshot-2026-12-08",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-08/goonfi-v2-479040181.so"
+  "collected_at": "2026-12-10T23:05:42Z",
+  "previous_slot": 479040181,
+  "release_tag": "snapshot-2026-12-10",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/goonfi-v2-479652230.so"
 }

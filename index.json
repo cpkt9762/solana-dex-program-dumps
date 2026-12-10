@@ -1296,6 +1296,14 @@
       "reference": "https://defillama.com/protocol/goonfi",
       "versions": [
         {
+          "last_deployed_slot": 479652230,
+          "sha256": "626a8ea90f6b5d2f0f417a16f4b43f2f6a032de676c520fba4c414c1023d72a8",
+          "size": 259200,
+          "collected_at": "2026-12-10T23:05:42Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/goonfi-v2-479652230.so"
+        },
+        {
           "last_deployed_slot": 479040181,
           "sha256": "d350d7fec9fea8d69e3058dea483d4fd27871fc9ef70dc5094849d5193abc077",
           "size": 255928,
@@ -1836,6 +1844,14 @@
       "reference": "https://defillama.com/protocol/whalestreet",
       "versions": [
         {
+          "last_deployed_slot": 479774545,
+          "sha256": "ffe109172d6f4e4d066dd435f63e0afe7e4fae197a892882a41d3295fc06f483",
+          "size": 675272,
+          "collected_at": "2026-12-10T23:05:54Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/whalestreet-479774545.so"
+        },
+        {
           "last_deployed_slot": 479402129,
           "sha256": "d356cf0b8efb5be27c5a9d82b5c039b7425bed5dae37e52207a69978e69af8c3",
           "size": 675552,
@@ -1905,6 +1921,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479821452,
+          "sha256": "cf1bc90638acd4f8e81cbb1addacad77f5203a8ed5c67cc5752bfdedeade0815",
+          "size": 2173296,
+          "collected_at": "2026-12-10T23:05:58Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/jupiter-v6-479821452.so"
+        },
         {
           "last_deployed_slot": 475802870,
           "sha256": "16172e5d56e1c167ee305bbda618690ba7c35792590d2634de6b35e57d9386ab",
@@ -2139,6 +2163,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479873678,
+          "sha256": "6240cb7b6fcd3cc9a6c303ea66d6a74afbabbbff7f0ae8d42b90db953bc66b8d",
+          "size": 3174880,
+          "collected_at": "2026-12-10T23:06:05Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/dflow-aggregator-v4-479873678.so"
+        },
         {
           "last_deployed_slot": 479534327,
           "sha256": "cad078396eba408a1f2537e9a4e10f1bd4e06b09bb71140eabed0188cb705cfd",
@@ -2403,6 +2435,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 479768025,
+          "sha256": "316bc719b4ff4453d13b6fad58736179b7524190e74bd615ea9a79a3b49c0387",
+          "size": 2308664,
+          "collected_at": "2026-12-10T23:06:12Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/bitget-dex-aggregator-479768025.so"
+        },
+        {
           "last_deployed_slot": 477273216,
           "sha256": "98ba02e5b98e530a029ccb61f5d94103b8b53ed102d9b1279d2c8ec11b78b604",
           "size": 2293576,
@@ -2523,6 +2563,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479861737,
+          "sha256": "85245b8f25db56458d2db0eefc7316c797742fe222156e66b5c94b5286189d71",
+          "size": 934656,
+          "collected_at": "2026-12-10T23:06:16Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/0x-settler-479861737.so"
+        },
         {
           "last_deployed_slot": 479384528,
           "sha256": "960fb29dad2cbb47b0c844d283839997488f3872d2cab9144ef4feeb53ba41ac",
