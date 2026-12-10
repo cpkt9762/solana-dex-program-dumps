@@ -243,6 +243,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 479472220,
+          "sha256": "0c4fa80e3c9b4a30a24681647ad63f8ae7b491e7531f0bec9ee175678b227168",
+          "size": 361600,
+          "collected_at": "2026-12-10T03:19:07Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/manifest-479472220.so"
+        },
+        {
           "last_deployed_slot": 468598282,
           "sha256": "138cbf98383b7070afb2841b2e29cd86867cbbd99a5f899674c6a5385d0d36c8",
           "size": 360400,
@@ -1828,6 +1836,14 @@
       "reference": "https://defillama.com/protocol/whalestreet",
       "versions": [
         {
+          "last_deployed_slot": 479402129,
+          "sha256": "d356cf0b8efb5be27c5a9d82b5c039b7425bed5dae37e52207a69978e69af8c3",
+          "size": 675552,
+          "collected_at": "2026-12-10T03:19:46Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/whalestreet-479402129.so"
+        },
+        {
           "last_deployed_slot": 462911254,
           "sha256": "27cce579917e9ee7c4ebfd295027999fe5714a6b8dcb5183b9515d6b2d6d844f",
           "size": 675848,
@@ -2123,6 +2139,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479534327,
+          "sha256": "cad078396eba408a1f2537e9a4e10f1bd4e06b09bb71140eabed0188cb705cfd",
+          "size": 3084880,
+          "collected_at": "2026-12-10T03:20:54Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/dflow-aggregator-v4-479534327.so"
+        },
         {
           "last_deployed_slot": 479095093,
           "sha256": "a6cf4e7efba2bee3ff2f49d87fe05175f535074db1aa9b1965a5c2d26bf76106",
@@ -2499,6 +2523,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 479384528,
+          "sha256": "960fb29dad2cbb47b0c844d283839997488f3872d2cab9144ef4feeb53ba41ac",
+          "size": 163336,
+          "collected_at": "2026-12-10T03:21:01Z",
+          "release_tag": "snapshot-2026-12-10",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/0x-settler-479384528.so"
+        },
         {
           "last_deployed_slot": 473772026,
           "sha256": "6835a0b1906fc5de90b17d05c0e321ccc95b6a708bfb1fc8ab7607992aa0094f",

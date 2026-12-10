@@ -3,14 +3,14 @@
   "program_id": "FW6zUqn4iKRaeopwwhwsquTY6ABWLLgjxtrC3VPnaWBf",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "xQU4hyE3Lv6cu3CZxjLHrfaKUM11y3RXrBpgArpCiGS",
-  "sha256": "27cce579917e9ee7c4ebfd295027999fe5714a6b8dcb5183b9515d6b2d6d844f",
-  "size": 675848,
-  "onchain_sha256": "98c5c4fccc5c1935853f76499d9bf618bedcca43814d95c5c58986b15de72a6a",
+  "sha256": "d356cf0b8efb5be27c5a9d82b5c039b7425bed5dae37e52207a69978e69af8c3",
+  "size": 675552,
+  "onchain_sha256": "e97f66c193d6554adf50ec596fa29fb848f12c06e31763fff995a8baecaea3be",
   "onchain_size": 676872,
-  "last_deployed_slot": 462911254,
+  "last_deployed_slot": 479402129,
   "upgrade_authority": "DYAK4jpwhbScSpU9wCmDnUdWrK3zeNzefGYLqHQPzwEe",
-  "collected_at": "2026-10-30T08:01:20Z",
-  "previous_slot": 462524737,
-  "release_tag": "snapshot-2026-10-30",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-10-30/whalestreet-462911254.so"
+  "collected_at": "2026-12-10T03:19:46Z",
+  "previous_slot": 462911254,
+  "release_tag": "snapshot-2026-12-10",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/whalestreet-479402129.so"
 }

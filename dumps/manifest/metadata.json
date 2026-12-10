@@ -3,14 +3,14 @@
   "program_id": "MNFSTqtC93rEfYHB6hF82sKdZpUDFWkViLByLd1k1Ms",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "G92J4ZFggKZ9LbsQ2zBpajRvRto7ed7uRuJJqWsX4BhJ",
-  "sha256": "138cbf98383b7070afb2841b2e29cd86867cbbd99a5f899674c6a5385d0d36c8",
-  "size": 360400,
-  "onchain_sha256": "ca1299a13394a7bcc4639b2a4c45333ab57181f273fedbf5831373287315bd27",
+  "sha256": "0c4fa80e3c9b4a30a24681647ad63f8ae7b491e7531f0bec9ee175678b227168",
+  "size": 361600,
+  "onchain_sha256": "65bc022e4e5e1a609dd37e915aa25212bdca7bc9075379b9f93fbb62bd3e10dd",
   "onchain_size": 486624,
-  "last_deployed_slot": 468598282,
+  "last_deployed_slot": 479472220,
   "upgrade_authority": "CDFU8tEWsVU2ZMiek57Sgk3Huha2yBNcSHLAts3V3Cbf",
-  "collected_at": "2026-11-12T20:06:19Z",
-  "previous_slot": 459237697,
-  "release_tag": "snapshot-2026-11-12",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-12/manifest-468598282.so"
+  "collected_at": "2026-12-10T03:19:07Z",
+  "previous_slot": 468598282,
+  "release_tag": "snapshot-2026-12-10",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-10/manifest-479472220.so"
 }
