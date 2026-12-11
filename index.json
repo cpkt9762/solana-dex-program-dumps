@@ -1688,6 +1688,14 @@
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
         {
+          "last_deployed_slot": 480139171,
+          "sha256": "cfa8a310bd6418bbc2a9c164d58cd665046d277e483c587b833268477487f263",
+          "size": 270768,
+          "collected_at": "2026-12-11T15:23:25Z",
+          "release_tag": "snapshot-2026-12-11",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-11/obsidian-480139171.so"
+        },
+        {
           "last_deployed_slot": 478619597,
           "sha256": "88ea39751a4c4360feb99ee20e5d86584457cbf1fc4f856a760a69b64607a9b5",
           "size": 261568,
@@ -2294,6 +2302,14 @@
       "website": "https://titan.exchange/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 480000122,
+          "sha256": "0deb961914d1a622d9d5348746de40db13e637ab859a0cf3aa126069c6790d5c",
+          "size": 3515032,
+          "collected_at": "2026-12-11T15:23:40Z",
+          "release_tag": "snapshot-2026-12-11",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-11/titan-480000122.so"
+        },
         {
           "last_deployed_slot": 478727753,
           "sha256": "f1825855bd4044389fe3ec0e5e6d8924ae5cc4ae01f0e4d99830f900ce6dffdc",
