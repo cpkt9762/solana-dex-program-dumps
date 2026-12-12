@@ -1852,6 +1852,14 @@
       "reference": "https://defillama.com/protocol/whalestreet",
       "versions": [
         {
+          "last_deployed_slot": 480257117,
+          "sha256": "81533657dbf844d6ebf9c0ba5d6ac64217c930d2bcdb4d7c4b6097bc90bde548",
+          "size": 637056,
+          "collected_at": "2026-12-12T09:45:37Z",
+          "release_tag": "snapshot-2026-12-12",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-12/whalestreet-480257117.so"
+        },
+        {
           "last_deployed_slot": 479774545,
           "sha256": "ffe109172d6f4e4d066dd435f63e0afe7e4fae197a892882a41d3295fc06f483",
           "size": 675272,
@@ -2302,6 +2310,14 @@
       "website": "https://titan.exchange/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 480347102,
+          "sha256": "fc6e111eda205e0de929a01a3eb3f824403c75ff398871bb3bfd594c84605a43",
+          "size": 3521400,
+          "collected_at": "2026-12-12T09:45:47Z",
+          "release_tag": "snapshot-2026-12-12",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-12/titan-480347102.so"
+        },
         {
           "last_deployed_slot": 480000122,
           "sha256": "0deb961914d1a622d9d5348746de40db13e637ab859a0cf3aa126069c6790d5c",
