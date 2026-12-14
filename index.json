@@ -1688,6 +1688,14 @@
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
         {
+          "last_deployed_slot": 481324227,
+          "sha256": "06b8a0e2913016c8451ea3af777b8f925e566eab59d400bf78bdd0e60e8dad8c",
+          "size": 391488,
+          "collected_at": "2026-12-14T14:29:54Z",
+          "release_tag": "snapshot-2026-12-14",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-14/obsidian-481324227.so"
+        },
+        {
           "last_deployed_slot": 481037593,
           "sha256": "c58394c975e1fec6c3f39e27d8fddbb30198ed35ad60393a7fddf841dadb0e18",
           "size": 390608,
