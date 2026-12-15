@@ -1379,6 +1379,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 481552898,
+          "sha256": "0a70b4e78dd9356f8836e55e7abd84e5704adcc642821d73e262897fa0551f90",
+          "size": 340928,
+          "collected_at": "2026-12-15T14:09:31Z",
+          "release_tag": "snapshot-2026-12-15",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/zerofi-481552898.so"
+        },
+        {
           "last_deployed_slot": 478776808,
           "sha256": "48e2bab73283b49192d0e46565227456172b9ecf612e65685f9325bde227449d",
           "size": 401120,
@@ -1687,6 +1695,14 @@
       "website": null,
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
+        {
+          "last_deployed_slot": 481709586,
+          "sha256": "739e3acdeea7f34eac1d1893ed38d9e2745ee9eca7b642989d9fdf2edd1f5598",
+          "size": 420728,
+          "collected_at": "2026-12-15T14:09:42Z",
+          "release_tag": "snapshot-2026-12-15",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/obsidian-481709586.so"
+        },
         {
           "last_deployed_slot": 481324227,
           "sha256": "06b8a0e2913016c8451ea3af777b8f925e566eab59d400bf78bdd0e60e8dad8c",
@@ -2136,6 +2152,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 481667164,
+          "sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
+          "size": 3346240,
+          "collected_at": "2026-12-15T14:09:53Z",
+          "release_tag": "snapshot-2026-12-15",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/okx-dex-router-v3-481667164.so"
+        },
         {
           "last_deployed_slot": 476897493,
           "sha256": "a3c0c3cf872d2440016d729b66e9cd8c07c64a74a211bc1c41bd538c59761dca",
