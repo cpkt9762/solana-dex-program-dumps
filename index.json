@@ -2220,6 +2220,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 481940158,
+          "sha256": "54c32315a5b650589cbdff75ec4989072a4edb9f65ccf1dde34f4e5333ef4384",
+          "size": 2925552,
+          "collected_at": "2026-12-16T08:42:31Z",
+          "release_tag": "snapshot-2026-12-16",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/dflow-aggregator-v4-481940158.so"
+        },
+        {
           "last_deployed_slot": 479873678,
           "sha256": "6240cb7b6fcd3cc9a6c303ea66d6a74afbabbbff7f0ae8d42b90db953bc66b8d",
           "size": 3174880,
@@ -2635,6 +2643,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 482086657,
+          "sha256": "85245b8f25db56458d2db0eefc7316c797742fe222156e66b5c94b5286189d71",
+          "size": 934656,
+          "collected_at": "2026-12-16T08:42:42Z",
+          "release_tag": "snapshot-2026-12-16",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/0x-settler-482086657.so"
+        },
         {
           "last_deployed_slot": 479861737,
           "sha256": "85245b8f25db56458d2db0eefc7316c797742fe222156e66b5c94b5286189d71",
