@@ -3,14 +3,14 @@
   "program_id": "Sett1erwx2eqT5A8uvu8GBxDFT2W5TNnhirL7hLmb8m",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "9euj8wLfhHwoF1DUhFRgoc1D7ugYueSVcCMT6bPymsdd",
-  "sha256": "85245b8f25db56458d2db0eefc7316c797742fe222156e66b5c94b5286189d71",
-  "size": 934656,
-  "onchain_sha256": "5f22f39fead2960e9dac3a45fd35ca6bcc7f89c65be5ad24ab7648c8990348c4",
-  "onchain_size": 1193320,
-  "last_deployed_slot": 482086657,
+  "sha256": "2971cf4d66341d5aba0870c75a954e613f084081017b6fee9189c7bf71e532f8",
+  "size": 1157312,
+  "onchain_sha256": "2971cf4d66341d5aba0870c75a954e613f084081017b6fee9189c7bf71e532f8",
+  "onchain_size": 1157312,
+  "last_deployed_slot": 482244551,
   "upgrade_authority": "ppPD9K2cD4et1qrpSBm3cHzemc1TzmykwE8hUsFgivq",
-  "collected_at": "2026-12-16T08:42:42Z",
-  "previous_slot": 479861737,
+  "collected_at": "2026-12-16T21:14:14Z",
+  "previous_slot": 482086657,
   "release_tag": "snapshot-2026-12-16",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/0x-settler-482086657.so"
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/0x-settler-482244551.so"
 }

@@ -3,14 +3,14 @@
   "program_id": "HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "6mcBm5FaVN41Mah1owk5zARZHWW9p3GhbRms9vPGCvVC",
-  "sha256": "739e3acdeea7f34eac1d1893ed38d9e2745ee9eca7b642989d9fdf2edd1f5598",
-  "size": 420728,
-  "onchain_sha256": "739e3acdeea7f34eac1d1893ed38d9e2745ee9eca7b642989d9fdf2edd1f5598",
-  "onchain_size": 420728,
-  "last_deployed_slot": 481709586,
+  "sha256": "97f6e00fbc749c8c5dd38ceab1775c83a08f72a98a6398e7803aced12d0916ac",
+  "size": 442368,
+  "onchain_sha256": "97f6e00fbc749c8c5dd38ceab1775c83a08f72a98a6398e7803aced12d0916ac",
+  "onchain_size": 442368,
+  "last_deployed_slot": 482318540,
   "upgrade_authority": "6iqLgPtKrpmJaXrAU8HmmcEWk9FVqsTZ2GF3eKD39xew",
-  "collected_at": "2026-12-15T14:09:42Z",
-  "previous_slot": 481324227,
-  "release_tag": "snapshot-2026-12-15",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/obsidian-481709586.so"
+  "collected_at": "2026-12-16T21:13:58Z",
+  "previous_slot": 481709586,
+  "release_tag": "snapshot-2026-12-16",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/obsidian-482318540.so"
 }

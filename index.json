@@ -1696,6 +1696,14 @@
       "reference": "https://solscan.io/account/HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
       "versions": [
         {
+          "last_deployed_slot": 482318540,
+          "sha256": "97f6e00fbc749c8c5dd38ceab1775c83a08f72a98a6398e7803aced12d0916ac",
+          "size": 442368,
+          "collected_at": "2026-12-16T21:13:58Z",
+          "release_tag": "snapshot-2026-12-16",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/obsidian-482318540.so"
+        },
+        {
           "last_deployed_slot": 481709586,
           "sha256": "739e3acdeea7f34eac1d1893ed38d9e2745ee9eca7b642989d9fdf2edd1f5598",
           "size": 420728,
@@ -1969,6 +1977,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 482328545,
+          "sha256": "14d176c310177b738b92d5671059a7c15da4f2ffec56c16d4644fb4a62759de5",
+          "size": 2173776,
+          "collected_at": "2026-12-16T21:14:04Z",
+          "release_tag": "snapshot-2026-12-16",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/jupiter-v6-482328545.so"
+        },
         {
           "last_deployed_slot": 479821452,
           "sha256": "cf1bc90638acd4f8e81cbb1addacad77f5203a8ed5c67cc5752bfdedeade0815",
@@ -2643,6 +2659,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 482244551,
+          "sha256": "2971cf4d66341d5aba0870c75a954e613f084081017b6fee9189c7bf71e532f8",
+          "size": 1157312,
+          "collected_at": "2026-12-16T21:14:14Z",
+          "release_tag": "snapshot-2026-12-16",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-16/0x-settler-482244551.so"
+        },
         {
           "last_deployed_slot": 482086657,
           "sha256": "85245b8f25db56458d2db0eefc7316c797742fe222156e66b5c94b5286189d71",
