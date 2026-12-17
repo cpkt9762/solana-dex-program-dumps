@@ -1379,6 +1379,14 @@
       "reference": "https://defillama.com/protocol/zerofi",
       "versions": [
         {
+          "last_deployed_slot": 482391857,
+          "sha256": "732caee2c388945dc8c2687d6913c080a47b2b703eb631c9bb05eef8bffcc250",
+          "size": 341360,
+          "collected_at": "2026-12-17T06:06:36Z",
+          "release_tag": "snapshot-2026-12-17",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-17/zerofi-482391857.so"
+        },
+        {
           "last_deployed_slot": 481552898,
           "sha256": "0a70b4e78dd9356f8836e55e7abd84e5704adcc642821d73e262897fa0551f90",
           "size": 340928,
