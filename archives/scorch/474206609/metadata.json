@@ -1,0 +1,16 @@
+{
+  "name": "scorch",
+  "program_id": "ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "2LG7p9rfwyLPYN1Sisv9oVzu2pmAX4kqbXFceG7PgUuE",
+  "sha256": "2c40b00959ccbabbda7e4758b215a810d8d507db6fc2a9e0d89c0b3931915354",
+  "size": 130992,
+  "onchain_sha256": "9aa224b440c70fc35c578d4a9326005fbc23beb8f67576b00e39396409e0d0cf",
+  "onchain_size": 139728,
+  "last_deployed_slot": 474206609,
+  "upgrade_authority": "F6qazjHEsMwHowDpLEVbwyJrtczPBecgYtFFTeptz862",
+  "collected_at": "2026-11-26T21:43:15Z",
+  "previous_slot": 468079633,
+  "release_tag": "snapshot-2026-11-26",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-26/scorch-474206609.so"
+}
