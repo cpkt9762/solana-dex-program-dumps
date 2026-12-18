@@ -3,14 +3,14 @@
   "program_id": "T1TANpTeScyeqVzzgNViGDNrkQ6qHz9KrSBS4aNXvGT",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "AJ6kePYqAgcFaYcNTYepy7y69HBHVaW3oGrVRSnSkwVC",
-  "sha256": "fc6e111eda205e0de929a01a3eb3f824403c75ff398871bb3bfd594c84605a43",
-  "size": 3521400,
-  "onchain_sha256": "6dd0a1a7053bf943bb15580d888d4b6d5a1f915b03ca8dbde2cd3a184fdb2550",
-  "onchain_size": 3536616,
-  "last_deployed_slot": 482655383,
+  "sha256": "e9266658ab5221a115bdd337420548476983e50e2c02f34508276a355e463d26",
+  "size": 3535416,
+  "onchain_sha256": "e9266658ab5221a115bdd337420548476983e50e2c02f34508276a355e463d26",
+  "onchain_size": 3535416,
+  "last_deployed_slot": 482833643,
   "upgrade_authority": "H92mY1R6CYDPpHjisrE3C7xqfgp7751f2R13aRoT4SbB",
-  "collected_at": "2026-12-17T22:15:07Z",
-  "previous_slot": 480347102,
-  "release_tag": "snapshot-2026-12-17",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-17/titan-482655383.so"
+  "collected_at": "2026-12-18T05:37:22Z",
+  "previous_slot": 482655383,
+  "release_tag": "snapshot-2026-12-18",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-18/titan-482833643.so"
 }

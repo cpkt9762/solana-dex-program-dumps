@@ -2415,6 +2415,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 482833643,
+          "sha256": "e9266658ab5221a115bdd337420548476983e50e2c02f34508276a355e463d26",
+          "size": 3535416,
+          "collected_at": "2026-12-18T05:37:22Z",
+          "release_tag": "snapshot-2026-12-18",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-18/titan-482833643.so"
+        },
+        {
           "last_deployed_slot": 482655383,
           "sha256": "fc6e111eda205e0de929a01a3eb3f824403c75ff398871bb3bfd594c84605a43",
           "size": 3521400,
