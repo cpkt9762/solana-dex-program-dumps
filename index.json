@@ -427,6 +427,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 483803397,
+          "sha256": "4ba34e8d6f5036c1b85b7df2338a38cb15c9315ce0a0a60e3d9b045ee7e286d5",
+          "size": 172760,
+          "collected_at": "2026-12-20T12:36:11Z",
+          "release_tag": "snapshot-2026-12-20",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-20/saros-amm-483803397.so"
+        },
+        {
           "last_deployed_slot": 379101676,
           "sha256": "a7fdf48428a321ba10698d691895de0dfefe2c8682ac33cdfb02ce4a1437a150",
           "size": 213032,
