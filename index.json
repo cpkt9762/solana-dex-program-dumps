@@ -75,6 +75,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 484231613,
+          "sha256": "2411580d371c1e4945d030907dc78ac512682d855be99456267767b2b4ca40d4",
+          "size": 999240,
+          "collected_at": "2026-12-21T15:45:31Z",
+          "release_tag": "snapshot-2026-12-21",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-21/raydium-launchlab-484231613.so"
+        },
+        {
           "last_deployed_slot": 478594274,
           "sha256": "52826c5b1a4a0a4cde83c080db37d82f02728eaa593a550a0c63f00d2abf79d9",
           "size": 1196512,
@@ -2017,6 +2025,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484254810,
+          "sha256": "14d176c310177b738b92d5671059a7c15da4f2ffec56c16d4644fb4a62759de5",
+          "size": 2173776,
+          "collected_at": "2026-12-21T15:46:30Z",
+          "release_tag": "snapshot-2026-12-21",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-21/jupiter-v6-484254810.so"
+        },
         {
           "last_deployed_slot": 482328545,
           "sha256": "14d176c310177b738b92d5671059a7c15da4f2ffec56c16d4644fb4a62759de5",
