@@ -2026,6 +2026,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 484256245,
+          "sha256": "167d078a49f20942f044a6113bd15cafe564a6ec3a677b1dc0762eee7b483e21",
+          "size": 2189792,
+          "collected_at": "2026-12-22T00:48:16Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/jupiter-v6-484256245.so"
+        },
+        {
           "last_deployed_slot": 484254810,
           "sha256": "14d176c310177b738b92d5671059a7c15da4f2ffec56c16d4644fb4a62759de5",
           "size": 2173776,
@@ -2291,6 +2299,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484362714,
+          "sha256": "5e3850aab562d3f3968d73821ad99f6faed95bc2f8df8c55724a9492064adaaa",
+          "size": 2803552,
+          "collected_at": "2026-12-22T00:48:24Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/dflow-aggregator-v4-484362714.so"
+        },
         {
           "last_deployed_slot": 482730691,
           "sha256": "94304fba547874c229454cb16a59f0c6e9b01944b772c7feb404ee88323a6397",
