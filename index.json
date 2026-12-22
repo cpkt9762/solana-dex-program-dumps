@@ -2627,6 +2627,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 484492660,
+          "sha256": "1964da2dd0d1aa036dafbae33168cccc7bfe39b6d5a8f19744b42ec3955fecd9",
+          "size": 2051816,
+          "collected_at": "2026-12-22T14:20:24Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/bitget-dex-aggregator-484492660.so"
+        },
+        {
           "last_deployed_slot": 482582173,
           "sha256": "b5aa62625105facc39b2cea216d47c44bbba2af32d393ba26adb3d57f4e8070f",
           "size": 2052728,
