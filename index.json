@@ -2300,6 +2300,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 484726056,
+          "sha256": "460314d7a5de0714e87bf78da4265b2ecd4828c4ef863fe10ef2e8d4aec83ae3",
+          "size": 2832624,
+          "collected_at": "2026-12-22T23:18:11Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/dflow-aggregator-v4-484726056.so"
+        },
+        {
           "last_deployed_slot": 484362714,
           "sha256": "5e3850aab562d3f3968d73821ad99f6faed95bc2f8df8c55724a9492064adaaa",
           "size": 2803552,
@@ -2454,6 +2462,14 @@
       "website": "https://titan.exchange/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484730327,
+          "sha256": "42899569ed4e19025bbbe8d9891074b21aeee515748fba12aed856fd1ef5bb10",
+          "size": 3541664,
+          "collected_at": "2026-12-22T23:18:15Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/titan-484730327.so"
+        },
         {
           "last_deployed_slot": 482833643,
           "sha256": "e9266658ab5221a115bdd337420548476983e50e2c02f34508276a355e463d26",
@@ -2954,6 +2970,14 @@
       "website": "https://bananagun.io/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484740218,
+          "sha256": "f2fdd09c88a76bb01b225e6a93c24279ce6ad1d18eaed1f81391990dfe931d7b",
+          "size": 1322712,
+          "collected_at": "2026-12-22T23:18:27Z",
+          "release_tag": "snapshot-2026-12-22",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/banana-gun-router-484740218.so"
+        },
         {
           "last_deployed_slot": 474246722,
           "sha256": "e8435a30218aabe75400e6b543eb4b3e9fae10aa8edd19c29a09f2175d76dd2f",

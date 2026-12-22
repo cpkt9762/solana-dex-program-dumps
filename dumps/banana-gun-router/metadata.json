@@ -3,14 +3,14 @@
   "program_id": "BANANAjs7FJiPQqJTGFzkZJndT9o7UmKiYYGaJz6frGu",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "6gNHNxTZFRNip1rjfJZNLPs5aoQzJJxN6cQHEV8weT8X",
-  "sha256": "e8435a30218aabe75400e6b543eb4b3e9fae10aa8edd19c29a09f2175d76dd2f",
-  "size": 1308056,
-  "onchain_sha256": "45260c36009e673b8555df770a0a44ea8aeda2478be2b2bb194e3517d1914337",
-  "onchain_size": 1526896,
-  "last_deployed_slot": 474246722,
+  "sha256": "f2fdd09c88a76bb01b225e6a93c24279ce6ad1d18eaed1f81391990dfe931d7b",
+  "size": 1322712,
+  "onchain_sha256": "f2fdd09c88a76bb01b225e6a93c24279ce6ad1d18eaed1f81391990dfe931d7b",
+  "onchain_size": 1322712,
+  "last_deployed_slot": 484740218,
   "upgrade_authority": "ETUvMNMgYPBUQsrJ9Esopwn7nrVva4vG8fNcZJfBCEcd",
-  "collected_at": "2026-11-26T21:43:37Z",
-  "previous_slot": 473453054,
-  "release_tag": "snapshot-2026-11-26",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-26/banana-gun-router-474246722.so"
+  "collected_at": "2026-12-22T23:18:27Z",
+  "previous_slot": 474246722,
+  "release_tag": "snapshot-2026-12-22",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/banana-gun-router-484740218.so"
 }

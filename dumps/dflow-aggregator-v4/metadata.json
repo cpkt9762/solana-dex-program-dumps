@@ -3,14 +3,14 @@
   "program_id": "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "HKHbVGGPJCbEkbY8Lg5kqdda3Mo8BJqUYaXqyPBaxy3m",
-  "sha256": "5e3850aab562d3f3968d73821ad99f6faed95bc2f8df8c55724a9492064adaaa",
-  "size": 2803552,
-  "onchain_sha256": "5e3850aab562d3f3968d73821ad99f6faed95bc2f8df8c55724a9492064adaaa",
-  "onchain_size": 2803552,
-  "last_deployed_slot": 484362714,
+  "sha256": "460314d7a5de0714e87bf78da4265b2ecd4828c4ef863fe10ef2e8d4aec83ae3",
+  "size": 2832624,
+  "onchain_sha256": "460314d7a5de0714e87bf78da4265b2ecd4828c4ef863fe10ef2e8d4aec83ae3",
+  "onchain_size": 2832624,
+  "last_deployed_slot": 484726056,
   "upgrade_authority": "9uo2iJKJkmiYwy5MrkrbGQXbPqwHXqvQaUqxhCkowgsh",
-  "collected_at": "2026-12-22T00:48:24Z",
-  "previous_slot": 482730691,
+  "collected_at": "2026-12-22T23:18:11Z",
+  "previous_slot": 484362714,
   "release_tag": "snapshot-2026-12-22",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/dflow-aggregator-v4-484362714.so"
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/dflow-aggregator-v4-484726056.so"
 }
