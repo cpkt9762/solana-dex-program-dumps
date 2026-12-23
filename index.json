@@ -129,6 +129,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 484841302,
+          "sha256": "54a3415532ebe838778ff29383f6ea3f2e063cb250d39ed1981e8858210e567a",
+          "size": 1769016,
+          "collected_at": "2026-12-23T06:14:31Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/meteora-dlmm-484841302.so"
+        },
+        {
           "last_deployed_slot": 423977638,
           "sha256": "7a03a1465ca5f2ed1331188adb8feb024d6663b78f00f1f3f5346909946083b5",
           "size": 2198032,
@@ -147,6 +155,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484841442,
+          "sha256": "d4fc8fcaab6d71d1515be7350324d5b767ccc3a68d16fd272809503b79e3c72f",
+          "size": 1253848,
+          "collected_at": "2026-12-23T06:14:36Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/meteora-damm-v2-484841442.so"
+        },
         {
           "last_deployed_slot": 457080014,
           "sha256": "ca7a32627e284798de74eab2c8c3fe5c904c02b282f93a3314d5ad5bc92e5a67",

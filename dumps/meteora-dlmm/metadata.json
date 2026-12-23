@@ -3,14 +3,14 @@
   "program_id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "HZcJwcJ2njPDxZtpPoKnF8v2w9QAx2rS7TdJPSRkbEhu",
-  "sha256": "7a03a1465ca5f2ed1331188adb8feb024d6663b78f00f1f3f5346909946083b5",
-  "size": 2198032,
-  "onchain_sha256": "d296c6771cec945601027613ca637c1be6721044c5859009d41c453477844c1f",
-  "onchain_size": 2229776,
-  "last_deployed_slot": 423977638,
+  "sha256": "54a3415532ebe838778ff29383f6ea3f2e063cb250d39ed1981e8858210e567a",
+  "size": 1769016,
+  "onchain_sha256": "54a3415532ebe838778ff29383f6ea3f2e063cb250d39ed1981e8858210e567a",
+  "onchain_size": 1769016,
+  "last_deployed_slot": 484841302,
   "upgrade_authority": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
-  "collected_at": "2026-10-24T18:08:13Z",
-  "previous_slot": null,
-  "release_tag": "snapshot-2026-10-24",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-10-24/meteora-dlmm-423977638.so"
+  "collected_at": "2026-12-23T06:14:31Z",
+  "previous_slot": 423977638,
+  "release_tag": "snapshot-2026-12-23",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/meteora-dlmm-484841302.so"
 }
