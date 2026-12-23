@@ -183,6 +183,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 485053726,
+          "sha256": "14f791cb90dfe1d1328fe645a8f0c2edd38abb70d2570635eadf1f0d0fc80ac0",
+          "size": 1270496,
+          "collected_at": "2026-12-23T23:13:00Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/meteora-damm-v1-485053726.so"
+        },
+        {
           "last_deployed_slot": 468782174,
           "sha256": "ea4e658199aba1f7d02d9db0e8ade226f99e618f96ffd66f4b7901dbafb97f58",
           "size": 1428872,
@@ -1517,6 +1525,14 @@
       "website": null,
       "reference": "https://defillama.com/protocol/bisonfi",
       "versions": [
+        {
+          "last_deployed_slot": 485054998,
+          "sha256": "7862082622cc4f65afe45a71b1a0ff7d40dcb9dd7b5757e25e00a7fdb2247539",
+          "size": 233840,
+          "collected_at": "2026-12-23T23:13:49Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/bisonfi-485054998.so"
+        },
         {
           "last_deployed_slot": 482747560,
           "sha256": "fdb23d36add5aad552eb343173d2745ae61551a79bfe7f54a417c34b9b2050d5",

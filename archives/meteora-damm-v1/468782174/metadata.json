@@ -1,0 +1,16 @@
+{
+  "name": "meteora-damm-v1",
+  "program_id": "Eo7WjKq67rjJQSZxS6z3YkapzY3eMj6Xy8X5EQVn5UaB",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "36CvGf4Db6N8ApGkh1F6PLGXK1SYFFBUiEDkJjPEvDL7",
+  "sha256": "ea4e658199aba1f7d02d9db0e8ade226f99e618f96ffd66f4b7901dbafb97f58",
+  "size": 1428872,
+  "onchain_sha256": "524353534312b332e486537f3c420b738cf09241e2f65b3eea7969ea28b8732a",
+  "onchain_size": 1924896,
+  "last_deployed_slot": 468782174,
+  "upgrade_authority": "JADaUV8kvDpDbJr55wxXJHVaBS3VCj8thZZHjfeuCVLd",
+  "collected_at": "2026-11-13T06:55:40Z",
+  "previous_slot": 457247107,
+  "release_tag": "snapshot-2026-11-13",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-11-13/meteora-damm-v1-468782174.so"
+}
