@@ -1,0 +1,16 @@
+{
+  "name": "okx-dex-router-v3",
+  "program_id": "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "program_data_address": "D1igAa8jmx8d1bFCK52Vb74etsVj9DiVLpXcb4WGPAvT",
+  "sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
+  "size": 3346240,
+  "onchain_sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
+  "onchain_size": 3346240,
+  "last_deployed_slot": 481667164,
+  "upgrade_authority": "CjoV5B96reuCfPh2rRK11G1QptG97jZdyZArTn3EN1Mj",
+  "collected_at": "2026-12-15T14:09:53Z",
+  "previous_slot": 476897493,
+  "release_tag": "snapshot-2026-12-15",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/okx-dex-router-v3-481667164.so"
+}

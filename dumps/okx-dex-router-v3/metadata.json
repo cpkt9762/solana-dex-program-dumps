@@ -3,14 +3,14 @@
   "program_id": "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "D1igAa8jmx8d1bFCK52Vb74etsVj9DiVLpXcb4WGPAvT",
-  "sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
-  "size": 3346240,
-  "onchain_sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
-  "onchain_size": 3346240,
-  "last_deployed_slot": 481667164,
+  "sha256": "72d4bc15527eac076c2b49006349070a313c44d6776118f8c33b09585b8e3aa0",
+  "size": 3369344,
+  "onchain_sha256": "72d4bc15527eac076c2b49006349070a313c44d6776118f8c33b09585b8e3aa0",
+  "onchain_size": 3369344,
+  "last_deployed_slot": 484916026,
   "upgrade_authority": "CjoV5B96reuCfPh2rRK11G1QptG97jZdyZArTn3EN1Mj",
-  "collected_at": "2026-12-15T14:09:53Z",
-  "previous_slot": 476897493,
-  "release_tag": "snapshot-2026-12-15",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-15/okx-dex-router-v3-481667164.so"
+  "collected_at": "2026-12-23T14:04:25Z",
+  "previous_slot": 481667164,
+  "release_tag": "snapshot-2026-12-23",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/okx-dex-router-v3-484916026.so"
 }

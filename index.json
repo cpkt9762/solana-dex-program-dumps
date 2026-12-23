@@ -1328,6 +1328,14 @@
       "reference": "https://defillama.com/protocol/goonfi",
       "versions": [
         {
+          "last_deployed_slot": 484973730,
+          "sha256": "7a160dcf42be4b12e1276aae5c1e7444017b3f9ca76330801dac7223691d5bb0",
+          "size": 274216,
+          "collected_at": "2026-12-23T14:04:06Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/goonfi-v2-484973730.so"
+        },
+        {
           "last_deployed_slot": 479652230,
           "sha256": "626a8ea90f6b5d2f0f417a16f4b43f2f6a032de676c520fba4c414c1023d72a8",
           "size": 259200,
@@ -2248,6 +2256,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 484916026,
+          "sha256": "72d4bc15527eac076c2b49006349070a313c44d6776118f8c33b09585b8e3aa0",
+          "size": 3369344,
+          "collected_at": "2026-12-23T14:04:25Z",
+          "release_tag": "snapshot-2026-12-23",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-23/okx-dex-router-v3-484916026.so"
+        },
         {
           "last_deployed_slot": 481667164,
           "sha256": "2a560bfac4494f0051ce0a041425beb53c8638e92eff0cc8343ac8219592a7e0",
