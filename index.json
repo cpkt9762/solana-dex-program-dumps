@@ -1038,6 +1038,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 485408157,
+          "sha256": "d1389975ff9a4fd22e9fb4ff783e6c63df019bad51859411ff56e5d26996cb17",
+          "size": 97024,
+          "collected_at": "2026-12-24T18:55:52Z",
+          "release_tag": "snapshot-2026-12-24",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-24/mercurial-485408157.so"
+        },
+        {
           "last_deployed_slot": 100141975,
           "sha256": "44bae35cb7e8c5bd829145fd29f7433651ea26956cef9799082074fdbd510305",
           "size": 199592,
@@ -2835,6 +2843,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 485387023,
+          "sha256": "84fbf26be65f122e4b4f83524478feeaef9d4313e9e7d2e01fe1798782ae66d6",
+          "size": 1166168,
+          "collected_at": "2026-12-24T18:56:24Z",
+          "release_tag": "snapshot-2026-12-24",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-24/0x-settler-485387023.so"
+        },
         {
           "last_deployed_slot": 482244551,
           "sha256": "2971cf4d66341d5aba0870c75a954e613f084081017b6fee9189c7bf71e532f8",
