@@ -486,6 +486,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 486673403,
+          "sha256": "177325c4ccc46e85c4584a10d6c7a7d15fd83d9f5949bbe554e45570227e8775",
+          "size": 1096808,
+          "collected_at": "2026-12-27T22:27:20Z",
+          "release_tag": "snapshot-2026-12-27",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-27/perena-486673403.so"
+        },
+        {
           "last_deployed_slot": 329553166,
           "sha256": "177325c4ccc46e85c4584a10d6c7a7d15fd83d9f5949bbe554e45570227e8775",
           "size": 1096808,

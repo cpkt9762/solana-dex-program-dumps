@@ -5,12 +5,12 @@
   "program_data_address": "64h2hsxpnUprJu87bwH7HcYxoVtbidw95bZ7m5JTXGp",
   "sha256": "177325c4ccc46e85c4584a10d6c7a7d15fd83d9f5949bbe554e45570227e8775",
   "size": 1096808,
-  "onchain_sha256": "f45357b0b8273edacf1ca3f497edf7c7a008fc3896de4f477d6a9bf9e31f5e04",
-  "onchain_size": 1100691,
-  "last_deployed_slot": 329553166,
+  "onchain_sha256": "daf5656f96d2a69548cf0f9aabcd6cd4bb845e6db5bfd08764d9b920d3c3e129",
+  "onchain_size": 1116091,
+  "last_deployed_slot": 486673403,
   "upgrade_authority": "CPJo7euWKrEETLmGJsctRnrXxbikFsb6KLN59moNN88K",
-  "collected_at": "2026-10-24T18:09:17Z",
-  "previous_slot": null,
-  "release_tag": "snapshot-2026-10-24",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-10-24/perena-329553166.so"
+  "collected_at": "2026-12-27T22:27:20Z",
+  "previous_slot": 329553166,
+  "release_tag": "snapshot-2026-12-27",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-27/perena-486673403.so"
 }
