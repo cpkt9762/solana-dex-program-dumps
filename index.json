@@ -394,6 +394,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 486978040,
+          "sha256": "91d5b3030269e9a1fd97999d41a81198ee07935a7e6e314ff9e6bbb56b48e1bf",
+          "size": 532320,
+          "collected_at": "2026-12-28T22:41:32Z",
+          "release_tag": "snapshot-2026-12-28",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-28/crema-486978040.so"
+        },
+        {
           "last_deployed_slot": 169658954,
           "sha256": "5a086ad2a968c86ef6381895212b2a40f097b9a2adcd87a675a54b0410b71e3b",
           "size": 1162504,
@@ -485,6 +493,14 @@
       "website": null,
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 487033613,
+          "sha256": "ccdc8e3a922f565330c5e5f3e2f5bd36646e41acc18dfae8dd5cc7c1f7584a07",
+          "size": 889168,
+          "collected_at": "2026-12-28T22:41:39Z",
+          "release_tag": "snapshot-2026-12-28",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-28/perena-487033613.so"
+        },
         {
           "last_deployed_slot": 486673403,
           "sha256": "177325c4ccc46e85c4584a10d6c7a7d15fd83d9f5949bbe554e45570227e8775",
