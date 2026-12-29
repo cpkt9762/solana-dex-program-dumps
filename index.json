@@ -2731,6 +2731,14 @@
       "reference": null,
       "versions": [
         {
+          "last_deployed_slot": 487251432,
+          "sha256": "d6dbf1d2b55ba10b3bb6f713a058c11e714b89968a27e55c3fa2bfe7781f47d5",
+          "size": 2068552,
+          "collected_at": "2026-12-29T07:23:56Z",
+          "release_tag": "snapshot-2026-12-29",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-29/bitget-dex-aggregator-487251432.so"
+        },
+        {
           "last_deployed_slot": 484492660,
           "sha256": "1964da2dd0d1aa036dafbae33168cccc7bfe39b6d5a8f19744b42ec3955fecd9",
           "size": 2051816,
@@ -2832,6 +2840,14 @@
       "website": "https://liquidmesh.io/",
       "reference": null,
       "versions": [
+        {
+          "last_deployed_slot": 487288570,
+          "sha256": "0940e33c04e4facf334245a33d9665e1881469c76dce533c5353f11ce8047da8",
+          "size": 968168,
+          "collected_at": "2026-12-29T07:24:03Z",
+          "release_tag": "snapshot-2026-12-29",
+          "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-29/liquidmesh-router-487288570.so"
+        },
         {
           "last_deployed_slot": 476860353,
           "sha256": "770625cb3a7f9c7e59f0e185c717f90953ae49b7eee05fe496111d3fcabf5bfa",

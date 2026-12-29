@@ -3,14 +3,14 @@
   "program_id": "HuTkmnrv4zPnArMqpbMbFhfwzTR7xfWQZHH1aQKzDKFZ",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "BbNg33EhQ4RcJ2KVmvt6No9uvQmtCS6NfjWKsK1GEBsC",
-  "sha256": "770625cb3a7f9c7e59f0e185c717f90953ae49b7eee05fe496111d3fcabf5bfa",
-  "size": 1160848,
-  "onchain_sha256": "29f1d030abce2bfa400e99a7f39440ae3175c8772d42a2af8d26e7ec7fd2d501",
-  "onchain_size": 1188256,
-  "last_deployed_slot": 476860353,
+  "sha256": "0940e33c04e4facf334245a33d9665e1881469c76dce533c5353f11ce8047da8",
+  "size": 968168,
+  "onchain_sha256": "0940e33c04e4facf334245a33d9665e1881469c76dce533c5353f11ce8047da8",
+  "onchain_size": 968168,
+  "last_deployed_slot": 487288570,
   "upgrade_authority": "G5YwUcyR9VXipwdRbWeno6Fr12oDEveLLsHrcKCPirVM",
-  "collected_at": "2026-12-03T07:49:25Z",
-  "previous_slot": 470517967,
-  "release_tag": "snapshot-2026-12-03",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-03/liquidmesh-router-476860353.so"
+  "collected_at": "2026-12-29T07:24:03Z",
+  "previous_slot": 476860353,
+  "release_tag": "snapshot-2026-12-29",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-29/liquidmesh-router-487288570.so"
 }

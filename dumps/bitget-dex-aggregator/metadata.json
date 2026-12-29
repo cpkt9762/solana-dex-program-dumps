@@ -3,14 +3,14 @@
   "program_id": "s7SunwrPG5SbViEKiViaDThPRJxkkTrNx2iRPN3exNC",
   "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
   "program_data_address": "DEcSydUJGmtg4SSpvaNfsqSikXnT2evjEwGXmoRPgj8D",
-  "sha256": "1964da2dd0d1aa036dafbae33168cccc7bfe39b6d5a8f19744b42ec3955fecd9",
-  "size": 2051816,
-  "onchain_sha256": "1964da2dd0d1aa036dafbae33168cccc7bfe39b6d5a8f19744b42ec3955fecd9",
-  "onchain_size": 2051816,
-  "last_deployed_slot": 484492660,
+  "sha256": "d6dbf1d2b55ba10b3bb6f713a058c11e714b89968a27e55c3fa2bfe7781f47d5",
+  "size": 2068552,
+  "onchain_sha256": "d6dbf1d2b55ba10b3bb6f713a058c11e714b89968a27e55c3fa2bfe7781f47d5",
+  "onchain_size": 2068552,
+  "last_deployed_slot": 487251432,
   "upgrade_authority": "22WRsfxoB9A6ctwD7735eyYxJidWsVbSvXQKcPAtaywB",
-  "collected_at": "2026-12-22T14:20:24Z",
-  "previous_slot": 482582173,
-  "release_tag": "snapshot-2026-12-22",
-  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-22/bitget-dex-aggregator-484492660.so"
+  "collected_at": "2026-12-29T07:23:56Z",
+  "previous_slot": 484492660,
+  "release_tag": "snapshot-2026-12-29",
+  "download_url": "https://github.com/cpkt9762/solana-dex-program-dumps/releases/download/snapshot-2026-12-29/bitget-dex-aggregator-487251432.so"
 }
